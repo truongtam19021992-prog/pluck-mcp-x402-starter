@@ -1,0 +1,65 @@
+{
+  "score_hook": {
+    "score": 1.52,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.1270555946436196,
+      "1": 0.3580988460893257,
+      "2": 0.38095873940145514,
+      "3": 0.13388681986559975
+    },
+    "engine": "gemini-decision-1",
+    "latencyMs": 162
+  },
+  "url_markdown": {
+    "url": "https://example.com/",
+    "title": "Example Domain",
+    "description": "",
+    "canonical": null,
+    "price": null,
+    "currency": null,
+    "headings": [],
+    "markdown": "Example Domain \n \nThis domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+    "links": [],
+    "jsonLdTypes": [],
+    "wordCount": 27,
+    "latencyMs": 24
+  },
+  "seo_meta_audit": {
+    "url": "https://example.com/",
+    "seoGeoScore": 0,
+    "grade": "F",
+    "title": {
+      "text": "Example Domain",
+      "length": 14,
+      "ok": false
+    },
+    "description": {
+      "text": "",
+      "length": 0,
+      "ok": false
+    },
+    "canonical": null,
+    "h1Count": 0,
+    "hasViewport": false,
+    "hasOpenGraph": false,
+    "hasTwitterCard": false,
+    "jsonLdTypes": [],
+    "hasLlmsTxt": false,
+    "robotsTxtFound": false,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+      "Adjust <title> length to 25-68 chars (currently 14).",
+      "Set meta description to 90-170 chars (currently 0).",
+      "Add <link rel=\"canonical\"> to consolidate ranking signals.",
+      "Use exactly one <h1> heading (found 0).",
+      "Add mobile <meta name=\"viewport\"> tag.",
+      "Add og:title and og:image tags for social & link previews.",
+      "Add twitter:card meta tag.",
+      "Add Schema.org JSON-LD (Product, Offer, FAQPage) for AI search citations.",
+      "Publish /llms.txt so ChatGPT, Claude, and Perplexity index your offerings cleanly.",
+      "Publish /robots.txt with Sitemap directive."
+    ],
+    "latencyMs": 18
+  }
+}
